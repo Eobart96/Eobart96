@@ -14,7 +14,11 @@
 <a href="https://github.com/Eobart96/SlovoKrok"><img align="left" src="assets/slovokrok.jpg" alt="SlovoKrok — изучение словацкого языка" width="400" /></a>
 
 **[SlovoKrok](https://github.com/Eobart96/SlovoKrok)**  
-Приложение для изучения словацкого языка.
+Приложение для самостоятельного изучения словацкого языка с объяснениями на русском.
+
+Уроки уровня A1, упражнения, чтение и повторение слов помогают двигаться шаг за шагом.
+
+**Технологии:** React · Python
 
 <br clear="all" />
 
