@@ -9,6 +9,8 @@
 **Vývoj · AI · Automatizácia**  
 Vytváram aplikácie a nástroje na riešenie praktických úloh.
 
+[Portfólio ↗](https://eobart96.github.io/Eobart96/)
+
 </div>
 
 ### ▸ Projekty
