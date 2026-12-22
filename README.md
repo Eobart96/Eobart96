@@ -9,13 +9,11 @@
 
 </div>
 
-### ▸ Портфолио
+### ▸ Проекты
 
 [![SlovoKrok — карточка проекта](https://svg.bookmark.style/api?url=https%3A%2F%2Fgithub.com%2FEobart96%2FSlovoKrok&mode=dark&style=horizontal)](https://github.com/Eobart96/SlovoKrok)
 
 [**SlovoKrok**](https://github.com/Eobart96/SlovoKrok) — приложение для изучения словацкого языка.  
-**ИИ-база** — автономный агент для личных задач и автоматизации.  
-**Переводчик SlovoKrok** — перевод и проверка текстов.
 
 ### ▸ Инструменты
 
@@ -28,4 +26,3 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/proxmox/proxmox-original.svg" alt="Proxmox" title="Proxmox" width="40" height="40" />
 </p>
 
-**Изучаю:** C · 2D-разработку · pandas · ИИ
