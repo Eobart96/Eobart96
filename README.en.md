@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/Eobart96">Русский</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.en.md">English</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.sk.md">Slovenčina</a></p>
+<p align="center"><a href="https://github.com/Eobart96/Eobart96/blob/main/README.ru.md">Русский</a> · <a href="https://github.com/Eobart96">English</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.sk.md">Slovenčina</a></p>
 
 <div align="center">
 
