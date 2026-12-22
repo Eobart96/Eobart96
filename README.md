@@ -1,30 +1,30 @@
-<p align="center"><a href="https://github.com/Eobart96">Русский</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.en.md">English</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.sk.md">Slovenčina</a></p>
+<p align="center"><a href="https://github.com/Eobart96/Eobart96/blob/main/README.ru.md">Русский</a> · <a href="https://github.com/Eobart96">English</a> · <a href="https://github.com/Eobart96/Eobart96/blob/main/README.sk.md">Slovenčina</a></p>
 
 <div align="center">
 
-<img src="assets/workspace.jpg" alt="Пиксельное рабочее пространство" width="720" />
+<img src="assets/workspace.jpg" alt="Pixel-art workspace" width="720" />
 
 # ✦ EOBART ✦
 
-**Разработка · ИИ · автоматизация**  
-Создаю приложения и инструменты для решения практических задач.
+**Development · AI · Automation**  
+I build applications and tools to solve practical problems.
 
 </div>
 
-### ▸ Проекты
+### ▸ Projects
 
-<a href="https://github.com/Eobart96/SlovoKrok"><img align="left" src="assets/slovokrok.jpg" alt="SlovoKrok — изучение словацкого языка" width="400" /></a>
+<a href="https://github.com/Eobart96/SlovoKrok"><img align="left" src="assets/slovokrok.jpg" alt="SlovoKrok — learn Slovak" width="400" /></a>
 
 **[SlovoKrok](https://github.com/Eobart96/SlovoKrok)**  
-Приложение для самостоятельного изучения словацкого языка с объяснениями на русском.
+An app for independent Slovak study, with explanations in Russian.
 
-Уроки уровня A1, упражнения, чтение и повторение слов помогают двигаться шаг за шагом.
+A1 lessons, exercises, reading and vocabulary practice help learners progress step by step.
 
-**Технологии:** React · Python
+**Built with:** React · Python
 
 <br clear="all" />
 
-### ▸ Инструменты
+### ▸ Tools
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" />
