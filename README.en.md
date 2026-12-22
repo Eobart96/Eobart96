@@ -9,6 +9,8 @@
 **Development · AI · Automation**  
 I build applications and tools to solve practical problems.
 
+[Portfolio website ↗](https://eobart96.github.io/Eobart96/)
+
 </div>
 
 ### ▸ Projects
