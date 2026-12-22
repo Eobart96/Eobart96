@@ -11,12 +11,12 @@
 
 ### ▸ Проекты
 
-<table>
-<tr>
-<td><a href="https://github.com/Eobart96/SlovoKrok"><img src="assets/slovokrok.jpg" alt="SlovoKrok — изучение словацкого языка" width="400" /></a></td>
-<td><a href="https://github.com/Eobart96/SlovoKrok"><strong>SlovoKrok</strong></a><br>Приложение для изучения словацкого языка.</td>
-</tr>
-</table>
+<a href="https://github.com/Eobart96/SlovoKrok"><img align="left" src="assets/slovokrok.jpg" alt="SlovoKrok — изучение словацкого языка" width="400" /></a>
+
+**[SlovoKrok](https://github.com/Eobart96/SlovoKrok)**  
+Приложение для изучения словацкого языка.
+
+<br clear="all" />
 
 ### ▸ Инструменты
 
