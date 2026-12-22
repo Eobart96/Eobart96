@@ -11,7 +11,7 @@
 
 ### ▸ Проекты
 
-[![SlovoKrok — карточка проекта](https://svg.bookmark.style/api?url=https%3A%2F%2Fgithub.com%2FEobart96%2FSlovoKrok&mode=dark&style=horizontal)](https://github.com/Eobart96/SlovoKrok)
+<a href="https://github.com/Eobart96/SlovoKrok"><img src="assets/slovokrok.jpg" alt="SlovoKrok — изучение словацкого языка" width="480" /></a>
 
 [**SlovoKrok**](https://github.com/Eobart96/SlovoKrok) — приложение для изучения словацкого языка.  
 
